@@ -1,10 +1,10 @@
 {
-  "originHash" : "62b3aea7da033580adeeb72b7214cd2ade7ba3473b393fec962a3ff60a131d76",
+  "originHash" : "7feda0a6e26b694d84a4ae325fcf3733d5eab8f518962cb41032f8714ebcf0b7",
   "pins" : [
     {
       "identity" : "onnxruntime-swift-package-manager",
       "kind" : "remoteSourceControl",
-      "location" : "https://github.com/kaka066888/onnxruntime-swift-package-manager",
+      "location" : "https://github.com/DEHA-GLOBAL-PTE-LTD/onnxruntime-swift-package-manager",
       "state" : {
         "revision" : "92e2b38b13dd9200cb8f9e9ce9d5995aba228325",
         "version" : "1.24.2-sonasi.1"

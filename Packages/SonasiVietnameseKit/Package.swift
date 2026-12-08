@@ -6,7 +6,7 @@ let package = Package(
     platforms: [.macOS(.v14), .iOS(.v17)],
     products: [.library(name: "SonasiVietnameseKit", targets: ["SonasiVietnameseKit"])],
     dependencies: [
-        .package(url: "https://github.com/kaka066888/onnxruntime-swift-package-manager", exact: "1.24.2-sonasi.1"),  // bản sao riêng: repo Microsoft đã bị gỡ (11/2026)
+        .package(url: "https://github.com/DEHA-GLOBAL-PTE-LTD/onnxruntime-swift-package-manager", exact: "1.24.2-sonasi.1"),  // bản sao riêng: repo Microsoft đã bị gỡ (11/2026)
     ],
     targets: [
         .binaryTarget(name: "CSeaG2P", path: "Frameworks/CSeaG2P.xcframework"),
